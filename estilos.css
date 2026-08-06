@@ -1,0 +1,464 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #050709;
+    color: #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* =========================================
+   ========================================= */
+.starwars-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #000000;
+    border-bottom: 2px solid #ffe81f; /* Línea neón en amarillo característico */
+    box-shadow: 0 4px 20px rgba(255, 232, 31, 0.25);
+}
+
+/* Logo (Izquierda) */
+.header-logo img {
+    height: 50px;
+    width: auto;
+    display: block;
+
+    filter: invert(82%) sepia(85%) saturate(1487%) hue-rotate(346deg) brightness(105%) contrast(104%);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.header-logo img:hover {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 10px #ffe81f);
+}
+
+
+.header-title {
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.header-title h1 {
+    font-size: 1.6rem;
+    color: #ffe81f;
+    letter-spacing: 3px;
+    font-weight: 900;
+    text-shadow: 0 0 10px rgba(255, 232, 31, 0.4);
+}
+
+.header-title .subtitle {
+    font-size: 0.75rem;
+    color: #38bdf8; /* Azul holograma */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+    margin-top: 3px;
+}
+
+
+.header-social {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.header-social a img {
+    width: 26px;
+    height: 26px;
+    display: block;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.header-social a img:hover {
+    transform: translateY(-3px) scale(1.1);
+    /* Resplandor azul tipo sable de luz */
+    filter: invert(67%) sepia(80%) saturate(1800%) hue-rotate(160deg) brightness(100%) contrast(100%) drop-shadow(0 0 8px #00f0ff);
+}
+
+/* =========================================
+   ========================================= */
+
+
+.hero-section {
+    text-align: center;
+    max-width: 700px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.hero-section h2 {
+    font-size: 2rem;
+    color: #ffe81f;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero-section p {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1.1rem;
+    color: #94a3b8;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn-saber {
+    display: inline-block;
+    padding: 12px 28px;
+    color: #00f0ff;
+    border: 2px solid #00f0ff;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.2);
+}
+
+.btn-saber:hover {
+    background-color: #00f0ff;
+    color: #000;
+    box-shadow: 0 0 20px #00f0ff;
+}
+
+/* =========================================
+   ========================================= */
+.starwars-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+    background-color: #000000;
+    border-top: 2px solid #ffe81f;
+    box-shadow: 0 -4px 20px rgba(255, 232, 31, 0.2);
+}
+
+.footer-logo img {
+    height: 45px;
+    width: auto;
+    display: block;
+    filter: invert(82%) sepia(85%) saturate(1487%) hue-rotate(346deg) brightness(105%) contrast(104%);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.footer-logo img:hover {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 8px #ffe81f);
+}
+
+.footer-info {
+    text-align: center;
+    max-width: 500px;
+}
+
+.footer-info .force-quote {
+    font-family: 'Orbitron', sans-serif;
+    color: #38bdf8;
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-bottom: 6px;
+    letter-spacing: 1px;
+}
+
+.footer-info .copyright {
+    font-size: 0.75rem;
+    color: #64748b;
+    line-height: 1.4;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.footer-social a img {
+    width: 26px;
+    height: 26px;
+    display: block;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.footer-social a img:hover {
+    transform: translateY(-3px) scale(1.1);
+    filter: invert(67%) sepia(80%) saturate(1800%) hue-rotate(160deg) brightness(100%) contrast(100%) drop-shadow(0 0 6px #00f0ff);
+}
+
+/* =========================================
+
+   ========================================= */
+@media (max-width: 768px) {
+    .starwars-header,
+    .starwars-footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        padding: 25px 20px;
+    }
+}
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d0f12;
+    color: #ffffff;
+    padding: 20px;
+}
+
+/* CONTENEDOR PRINCIPAL (Flexbox alineado en columna) */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+/* BANNER DE BIENVENIDA */
+.welcome-box {
+    text-align: center;
+    background-color: #161b22;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #ffe81f; /* Amarillo Star Wars */
+    width: 100%;
+}
+
+.welcome-box h1 {
+    color: #ffe81f;
+    margin-bottom: 10px;
+}
+
+.welcome-box p {
+    color: #c9d1d9;
+}
+
+/* SECCIÓN DE TRILOGÍAS */
+.trilogies-section {
+    width: 100%;
+}
+
+.trilogies-section h2 {
+    color: #00d2ff; /* Azul espada láser */
+    margin-bottom: 15px;
+}
+
+/* CARDS CON FLEXBOX */
+.cards-wrapper {
+    display: flex;
+    flex-wrap: wrap; /* Se adapta automáticamente a pantallas chicas */
+    gap: 15px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1 1 220px; /* Tamaño flexible para que las 3 entren en fila */
+    background-color: #161b22;
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid #30363d;
+}
+
+.card h3 {
+    color: #ffe81f;
+    margin-bottom: 5px;
+}
+
+.card p {
+    color: #8b949e;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.card strong {
+    color: #ffffff;
+}
+
+/* BOTONES GLOBALES */
+button {
+    padding: 10px;
+    background-color: #ffe81f;
+    color: #000;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e6cf00;
+}
+
+.herosection {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+
+
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d0f12;
+    color: #ffffff;
+    padding: 20px;
+}
+
+/* CONTENEDOR PRINCIPAL CON FLEXBOX */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+/* CABECERA / BANNER DE LA SUBPÁGINA */
+.page-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #161b22;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #ffe81f; /* Amarillo Star Wars */
+    width: 100%;
+    gap: 12px;
+}
+
+.page-header h1 {
+    color: #ffe81f;
+    font-size: 2rem;
+}
+
+.page-header p {
+    color: #c9d1d9;
+}
+
+.btn-back {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 8px 16px;
+    background-color: transparent;
+    color: #00d2ff; /* Azul espada láser */
+    border: 1px solid #00d2ff;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-back:hover {
+    background-color: #00d2ff;
+    color: #0d0f12;
+}
+
+/* SECCIONES DE MEDIOS */
+.media-section {
+    width: 100%;
+}
+
+.media-section h2 {
+    color: #00d2ff;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 8px;
+}
+
+/* GRILLAS CON FLEXBOX */
+.image-grid,
+.video-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.media-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    overflow: hidden;
+    flex: 1 1 280px; /* Tamaño flexible */
+}
+
+/* ESTILOS DE IMÁGENES */
+.image-wrapper {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.media-card:hover .image-wrapper img {
+    transform: scale(1.05); /* Efecto zoom leve al pasar el mouse */
+}
+
+/* ESTILOS DE VIDEOS DE YOUTUBE (RESPONSIVE) */
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%; /* Relación de aspecto 16:9 */
+    background-color: #000;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+.card-caption {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.card-caption h3 {
+    color: #ffe81f;
+    font-size: 1.1rem;
+}
+
+.card-caption p {
+    color: #8b949e;
+    font-size: 0.9rem;
+}

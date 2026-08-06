@@ -1,28 +1,131 @@
+
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title></title>
-  </head>
-  <body>
-    <h1 style="color:green">Pizza italiana</h1>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holonet Archives - Star Wars</title>
+    <!-- Vinculación del archivo CSS externo -->
+    <link rel="stylesheet" href="estilos.css">
+    <!-- Fuente temática de Google Fonts (Orbitron) -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
 
-    <h2 style="color:red">Lista de ingredientes</h2>
-    <ul>
-      <li>Harina</li>
-<li>Sevadura</li>
-<li>Salsa de tomate</li>
-<li>Queso mozzarella</li>
-    </ul>
+    <!-- HEADER TEMÁTICO STAR WARS (CON FLEXBOX) -->
+    <header class="starwars-header">
+        <!-- 1. Logo (Izquierda) -->
+        <div class="header-logo">
+            <a href="#">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Star_Wars_Logo.svg" alt="Star Wars Logo">
+            </a>
+        </div>
 
-    <h2 style="color:blue">Preparación</h2>
-<ol>
-  <li>Fermentar la masa</li>
-  <li>Reposo de entre 6 a 8 horas</li>
-  <li>Ponerle queso mozzarella y salsa de tomate</li>
-  <li>Meter en el horno a 250-300°C</li>
-</ol>
+        <!-- 2. Título / Holonet (Centro) -->
+        <div class="header-title">
+            <h1>HOLONET ARCHIVES</h1>
+            <span class="subtitle">Base de Datos de la Galaxia</span>
+        </div>
+
+        <!-- 3. Redes Sociales (Derecha) -->
+        <div class="header-social">
+            <a href="https://www.facebook.com/?locale=es_LA" aria-label="Facebook Galáctico" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/" aria-label="Instagram Galáctico" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+            </a>
+            <a href="https://x.com/?lang=es" aria-label="Twitter Galáctico" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968958.png" alt="Twitter / X">
+            </a>
+        </div>
+    </header>
 
 
-  </body>
+
+
+    <main class="main-container">
+
+      <section class="herosection">
+          <h2>QUE LA FUERZA TE ACOMPAÑE</h2>
+          <p>Bienvenido a los archivos del Holonet. Explora el conocimiento de la galaxia, desde la era de la Alta República hasta el surgimiento de la Primera Orden.</p>
+<a href="info.html" target="_blank" class="btn-saber">EXPLORAR ARCHIVOS</a>
+
+
+      </section>
+
+          <!-- Banner de Bienvenida -->
+          <section class="welcome-box">
+              <h1>La Saga Skywalker</h1>
+              <p>Explora las trilogías que definieron la historia de la galaxia muy, muy lejana.</p>
+          </section>
+
+          <!-- Trilogías en Tarjetas -->
+          <section class="trilogies-section">
+              <h2>Trilogías Principales</h2>
+
+              <div class="cards-wrapper">
+                  <article class="card">
+                      <h3>Trilogía Precuela</h3>
+                      <p><strong>Episodios I - III</strong></p>
+                      <p>El ascenso y caída de Anakin Skywalker, la caída de los Jedi y la creación del Imperio Galáctico.</p>
+                      <a href="https://es.wikipedia.org/wiki/Segunda_trilog%C3%ADa_de_Star_Wars"  target="_blank" ><button>Ver Películas</button></a>
+
+
+                  </article>
+
+                  <article class="card">
+                      <h3>Trilogía Original</h3>
+                      <p><strong>Episodios IV - VI</strong></p>
+                      <p>Luke Skywalker se une a la Alianza Rebelde para derrotar a Darth Vader y al Imperio.</p>
+                    <a href="https://es.wikipedia.org/wiki/Primera_trilog%C3%ADa_de_Star_Wars"  target="_blank" > <button>Ver Películas</button></a>
+                  </article>
+
+                  <article class="card">
+                      <h3>Trilogía Secuela</h3>
+                      <p><strong>Episodios VII - IX</strong></p>
+                      <p>Rey y la Resistencia se enfrentan a Kylo Ren y la Primera Orden para restaurar la paz.</p>
+                    <a href="https://en.wikipedia.org/wiki/Star_Wars_sequel_trilogy"  target="_blank" ><button>Ver Películas</button></a>
+                  </article>
+              </div>
+          </section>
+
+      </main>
+
+
+
+
+
+
+
+    <!-- FOOTER TEMÁTICO STAR WARS (CON FLEXBOX) -->
+    <footer class="starwars-footer">
+        <!-- 1. Logo (Izquierda) -->
+        <div class="footer-logo">
+            <a href="#">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Star_Wars_Logo.svg" alt="Star Wars Logo">
+            </a>
+        </div>
+
+        <!-- 2. Cita y Derechos (Centro) -->
+        <div class="footer-info">
+            <p class="force-quote">"Hace mucho tiempo en una galaxia muy, muy lejana..."</p>
+            <p class="copyright">&copy; 2026 Holonet Archives. Proyecto de fans no oficial. Marca registrada de Lucasfilm Ltd. / Disney.</p>
+        </div>
+
+        <!-- 3. Redes Sociales (Derecha) -->
+        <div class="footer-social">
+            <a href="https://www.facebook.com/?locale=es_LA" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+            </a>
+            <a href="https://x.com/?lang=es" aria-label="Twitter / X" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968958.png" alt="Twitter / X">
+            </a>
+        </div>
+    </footer>
+
+</body>
 </html>
